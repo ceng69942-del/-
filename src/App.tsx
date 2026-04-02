@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { GOALS, MEALS } from './constants';
 import { Meal, CartItem, GoalType } from './types';
+import ChatBot from './components/ChatBot';
 
 export default function App() {
   const [selectedGoal, setSelectedGoal] = useState<GoalType | null>(null);
@@ -526,6 +527,9 @@ export default function App() {
           <span className="font-black text-lg">${totalAmount}</span>
         </motion.button>
       )}
+
+      {/* AI ChatBot */}
+      <ChatBot />
     </div>
   );
 }
